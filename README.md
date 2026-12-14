@@ -14,9 +14,10 @@
   
   ### Hi there 👋
 
-  I'm Stéphane Nguyen, a CS student fond of machine learning, and currently working on continuous diffusion models for discrete tasks.
-  Was previously working on world models (and still think about them).
-  
+  I'm Stéphane Nguyen, a PhD student in Computer Science at the University of Geneva, supervised by François Fleuret in the Machine Learning Group.
+
+  I'm interested in generative models, particularly for images and video. I'm currently exploring generation order and the degree of sequentialization in diffusion and autoregressive models, using discrete tasks as a   starting point.
+
 </div>
 
 
